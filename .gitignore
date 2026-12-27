@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+nova_memory.db
+*.glb
+*.stl
+.env
